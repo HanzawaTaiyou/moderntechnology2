@@ -5,13 +5,14 @@ class HomePage extends StatelessWidget{
   @override
   Widget build(BuildContext context) {
     return Scaffold(
+      backgroundColor: Color.fromARGB(255, 220, 254, 255),
       appBar: AppBar(
         title: Text("ホーム"),
       ),
       body: Center(
         child: Column(
           children: [
-            Text("日光を浴びよう！"),
+            Text("今日の天気： 晴れ"),
             TextButton(
               child: Text("1ページ目に遷移する"),
               onPressed: (){
@@ -22,6 +23,7 @@ class HomePage extends StatelessWidget{
                 ));
               },
             ),
+            Text("日光を浴びよう！")
         ],)
       ),
     );

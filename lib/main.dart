@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_application_1/homepage.dart';
-import 'MainPageWidget.dart';
+import 'package:flutter_application_1/MainPageWidget.dart';
 
 void main() {
   runApp(const MyApp());
