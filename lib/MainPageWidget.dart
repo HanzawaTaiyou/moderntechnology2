@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_application_1/homepage.dart';
-import 'list/CouponListView.dart';
-import 'detail/CouponDetail.dart';
+import 'list/MissionListView.dart';
+import 'detail/MissionDetail.dart';
 
 class MainPageWidget extends StatefulWidget{
 
@@ -30,8 +30,12 @@ class _MainPageWidget extends State<MainPageWidget>{
 
   @override
   Widget build(BuildContext context) {
-    return Column(
-      children: [
+    return Scaffold(
+      appBar: AppBar(
+        title: Text("ホーム"),
+      ),
+      body: Column(
+        children: [
           TextButton(
             child: Text("ホームへ戻る"),
             onPressed: (){
@@ -44,12 +48,13 @@ class _MainPageWidget extends State<MainPageWidget>{
             },
           ),
 
-        Expanded(
-          child: CouponListView(openDetail),
-        ),
-            if (_isSelectedItem)
-          CouponDetail(closeDetail)
-      ],
+          Expanded(
+            child: MissionListView(openDetail),
+          ),
+          if (_isSelectedItem)
+            MissionDetail(closeDetail)
+        ],
+      ),
     );
   }
 }

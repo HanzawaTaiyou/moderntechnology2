@@ -1,10 +1,10 @@
 import 'package:flutter/material.dart';
-import 'CouponListItem.dart';
+import 'MissionListItem.dart';
 
-class CouponListView extends StatelessWidget{
+class MissionListView extends StatelessWidget{
 
   Function onPressed;
-  CouponListView(this.onPressed);
+  MissionListView(this.onPressed);
 
   @override
   Widget build(BuildContext context) {
@@ -17,9 +17,9 @@ class CouponListView extends StatelessWidget{
   Widget buildListView(){
     return ListView(
       children: [
-        CouponListItem(onPressed),
-        CouponListItem(onPressed),
-        CouponListItem(onPressed),
+        MissionListItem(onPressed),
+        MissionListItem(onPressed),
+        MissionListItem(onPressed),
       ],
     );
   }
@@ -32,7 +32,7 @@ class CouponListView extends StatelessWidget{
     return ListView.builder(
       itemCount: items.length,
         itemBuilder: (BuildContext context, int index) {
-          return CouponListItem(onPressed);
+          return MissionListItem(onPressed);
         }
     );
   }

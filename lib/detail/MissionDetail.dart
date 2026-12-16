@@ -1,10 +1,10 @@
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
 
-class CouponDetail extends StatelessWidget {
+class MissionDetail extends StatelessWidget {
 
   Function closeAction;
-  CouponDetail(this.closeAction);
+  MissionDetail(this.closeAction);
 
   @override
   Widget build(BuildContext context) {
@@ -34,7 +34,7 @@ class CouponDetail extends StatelessWidget {
       //  表示するサイズを最小にする
       mainAxisSize: MainAxisSize.min,
       children: [
-        Image.asset('assets/images/c_img.jpg'),
+        Image.asset('assets/images/sun_icon.png'),
         mainCenterContent(),
         mainBottomContent(),
       ],

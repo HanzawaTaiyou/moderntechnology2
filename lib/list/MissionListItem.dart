@@ -1,10 +1,10 @@
 import 'package:flutter/material.dart';
 import 'MainContent.dart';
 
-class CouponListItem extends StatelessWidget {
+class MissionListItem extends StatelessWidget {
 
   Function onPressed;
-  CouponListItem(this.onPressed);
+  MissionListItem(this.onPressed);
 
   @override
   Widget build(BuildContext context) {
@@ -42,7 +42,7 @@ class CouponListItem extends StatelessWidget {
   Widget imageWidget(){
     return ClipRect(
         child: FittedBox(
-          child: Image.asset('assets/images/c_img.jpg'),
+          child: Image.asset('assets/images/sun_icon.png'),
           fit: BoxFit.cover,
         )
     );

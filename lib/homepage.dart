@@ -23,6 +23,18 @@ class HomePage extends StatelessWidget{
               child:Text("日光を浴びよう！"),
             ),
             Positioned(
+              bottom: 80,
+              left: 10,
+              width: MediaQuery.of(context).size.width - 10,
+              child:ElevatedButton(
+                child: Text("日光を浴びる"),
+                onPressed: () {
+                  print("ボタンが押された！");
+                },
+              ),
+            ),
+            
+            Positioned(
               bottom: 50,
               right: 30,
               child:TextButton(
