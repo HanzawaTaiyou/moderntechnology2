@@ -20,14 +20,19 @@ class HomePage extends StatelessWidget {
         child: Stack(
           children: [
             Positioned(
-              top: 25,
+              top: 40,
               left: 20,
               child: Text("現在の天気：", style: TextStyle(fontSize: 18)),
             ),
             Positioned(
+              top: 60,
+              right: 15,
+              child: Text("08:30", style: TextStyle(fontSize: 60)),
+            ),
+            Positioned(
               top: 18,
               right: 15,
-              child: Text("08:30", style: TextStyle(fontSize: 46)),
+              child: Text("2027/01/01(金)", style: TextStyle(fontSize: 26)),
             ),
             Positioned(
               top: 65,
@@ -38,8 +43,9 @@ class HomePage extends StatelessWidget {
               top: 256,
               left: 16,
               right: 16,
-              height: 237,
+              height: 300,
               child: Container(
+                padding: EdgeInsets.symmetric(horizontal: 22, vertical: 8),
                 decoration: BoxDecoration(
                   color: Colors.white,
                   border: Border.all(color: Colors.black, width: 1.5),
@@ -48,7 +54,7 @@ class HomePage extends StatelessWidget {
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
-                    Text("　32日連続🔺", style: TextStyle(fontSize: 20)),
+                    Text("32日連続🔺", style: TextStyle(fontSize: 20)),
 
                     Center(
                       child: Text("累計サンパワー", style: TextStyle(fontSize: 24)),
@@ -57,6 +63,7 @@ class HomePage extends StatelessWidget {
                     SizedBox(height: 16),
 
                     Center(child: Text("280p", style: TextStyle(fontSize: 34))),
+
                     SizedBox(height: 20),
 
                     Text("Lv.5", style: TextStyle(fontSize: 20)),
@@ -67,14 +74,12 @@ class HomePage extends StatelessWidget {
                       borderRadius: BorderRadius.circular(30),
                       child: Stack(
                         children: [
-                          // 黒い背景ゲージ
                           Container(
                             height: 33,
                             width: double.infinity,
                             color: Colors.black,
                           ),
 
-                          // オレンジ色のゲージ
                           FractionallySizedBox(
                             widthFactor: 0.85,
                             child: Container(
@@ -82,17 +87,15 @@ class HomePage extends StatelessWidget {
                               color: Color(0xFFFFB900),
                             ),
                           ),
-                          Align(
-                            alignment: Alignment.centerRight,
-                            child: Text(
-                              "次のレベルまで 20p",
-                              style: TextStyle(
-                                fontSize: 14,
-                                color: Colors.black,
-                              ),
-                            ),
-                          ),
                         ],
+                      ),
+                    ),
+
+                    Align(
+                      alignment: Alignment.centerRight,
+                      child: Text(
+                        "次のレベルまで 20p",
+                        style: TextStyle(fontSize: 14, color: Colors.black),
                       ),
                     ),
                   ],
