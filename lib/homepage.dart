@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:flutter_application_1/firstpage.dart';
+import 'package:flutter_application_1/MainPageWidget.dart';
 
 class HomePage extends StatelessWidget{
   @override
@@ -10,20 +10,33 @@ class HomePage extends StatelessWidget{
         title: Text("ホーム"),
       ),
       body: Center(
-        child: Column(
+        child: Stack(
           children: [
-            Text("今日の天気： 晴れ"),
-            TextButton(
-              child: Text("1ページ目に遷移する"),
-              onPressed: (){
-                // （1） 指定した画面に遷移する
-                Navigator.push(context, MaterialPageRoute(
-                  // （2） 実際に表示するページ(ウィジェット)を指定する
-                  builder: (context) => FirstPage()
-                ));
-              },
+            Positioned(
+              top: 50,
+              left: 30,
+              child:Text("今日の天気： 晴れ"),
             ),
-            Text("日光を浴びよう！")
+            Positioned(
+              top: 150,
+              left: 100,
+              child:Text("日光を浴びよう！"),
+            ),
+            Positioned(
+              bottom: 50,
+              right: 30,
+              child:TextButton(
+                child: Text("今日のミッションへ"),
+                  onPressed: (){
+                    // （1） 指定した画面に遷移する
+                    Navigator.push(context, MaterialPageRoute(
+                    // （2） 実際に表示するページ(ウィジェット)を指定する
+                    builder: (context) => MainPageWidget()
+                    )
+                  );
+                },
+              ),
+            ),
         ],)
       ),
     );

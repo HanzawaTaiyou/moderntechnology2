@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_application_1/homepage.dart';
 import 'list/CouponListView.dart';
 import 'detail/CouponDetail.dart';
 
@@ -29,10 +30,24 @@ class _MainPageWidget extends State<MainPageWidget>{
 
   @override
   Widget build(BuildContext context) {
-    return Stack(
+    return Column(
       children: [
-        CouponListView(openDetail),
-        if (_isSelectedItem)
+          TextButton(
+            child: Text("ホームへ戻る"),
+            onPressed: (){
+              // （1） 指定した画面に遷移する
+              Navigator.push(context, MaterialPageRoute(
+                // （2） 実際に表示するページ(ウィジェット)を指定する
+                builder: (context) => HomePage()
+              )
+              );
+            },
+          ),
+
+        Expanded(
+          child: CouponListView(openDetail),
+        ),
+            if (_isSelectedItem)
           CouponDetail(closeDetail)
       ],
     );
